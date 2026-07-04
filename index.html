@@ -1,0 +1,1016 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Personal portfolio of Yashas C S - Full Stack Developer. Rebuilt with dark/light neumorphic UI.">
+    <title>Yashas C S | Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css?v=1.3">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function () {
+            emailjs.init({ publicKey: "nTXGUKICvYNYLnrSJ" });
+        })();
+    </script>
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">PORTFOLIO<span>.</span></a>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#portfolio" class="nav-link">Projects</a>
+                <a href="#certifications" class="nav-link">Certifications</a>
+                <a href="#resume" class="nav-link">Resume</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggleBtn" aria-label="Toggle Theme">
+                    <!-- Sun Icon (visible in Dark Mode) -->
+                    <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path
+                            d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+                        </path>
+                    </svg>
+                    <!-- Moon Icon (visible in Light Mode) -->
+                    <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+                <a href="assets/Yashas__Resume__.pdf" download="Yashas_Resume.pdf" class="btn-nav-download">
+                    Download CV
+                    <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                </a>
+                <button class="mobile-toggle" id="mobileToggleBtn" aria-label="Toggle Mobile Menu">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="pill-badge">WELCOME TO MY WORLD</span>
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Yashas C S</span></h1>
+                <h2 class="hero-subtitle">a <span id="typewriter" class="typewriter-text">Developer.</span></h2>
+                <p class="hero-description">
+                    Experienced frontend developer with a passion for creating visually stunning and user-friendly
+                    websites. Highly motivated to write clean, maintainable code.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn-hero-primary">Hire Me</a>
+                    <a href="assets/Yashas__Resume__.pdf" download="Yashas_Resume.pdf" class="btn-hero-secondary">
+                        Download CV
+                        <svg class="btn-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                            <polyline points="7 10 12 15 17 10"></polyline>
+                            <line x1="12" y1="15" x2="12" y2="3"></line>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="hero-social-row">
+                    <span class="social-label-text">FIND ME ON</span>
+                    <div class="social-icon-group">
+                        <a href="https://www.instagram.com/__yashasyashu07__?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw%3D%3D"
+                            target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="hero-social-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/yashas-c-s-783402397/" target="_blank"
+                            rel="noopener noreferrer" aria-label="LinkedIn" class="hero-social-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                </path>
+                                <rect x="2" y="9" width="4" height="12"></rect>
+                                <circle cx="4" cy="4" r="2"></circle>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/yashas-cmd-spec" target="_blank" rel="noopener noreferrer"
+                            aria-label="GitHub" class="hero-social-btn">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4">
+                                </path>
+                                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="image-glow-container">
+                    <div class="glow-bg"></div>
+                    <div class="image-frame">
+                        <img src="assets/yashas_portrait.jpg" alt="Yashas C S portrait" class="portrait-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="section-container">
+            <span class="section-label">FEATURES</span>
+            <h2 class="section-title">What I Do</h2>
+
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Web Development</h3>
+                    <p class="card-desc">Designing modern responsive interfaces using semantic layouts, CSS variable
+                        frameworks, and active state animations.</p>
+                    <span class="card-arrow">&rarr;</span>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">App Development</h3>
+                    <p class="card-desc">Crafting robust, high-performance backends and server layers utilizing Node.js,
+                        Express, and secure database frameworks.</p>
+                    <span class="card-arrow">&rarr;</span>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">VLSI Technologies</h3>
+                    <p class="card-desc">Exploring chip design fundamentals, hardware description languages, and
+                        integrated circuit design principles for embedded systems.</p>
+                    <span class="card-arrow">&rarr;</span>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="feature-card">
+                    <div class="card-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
+                            <line x1="12" y1="18" x2="12.01" y2="18"></line>
+                        </svg>
+                    </div>
+                    <h3 class="card-title">Mobile App</h3>
+                    <p class="card-desc">Building hybrid, adaptative mobile web configurations that provide native app
+                        performance on any mobile screen.</p>
+                    <span class="card-arrow">&rarr;</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills">
+        <div class="section-container">
+            <span class="section-label text-center">Development Skill</span>
+            <h2 class="section-title text-center">Skills</h2>
+
+            <div class="skills-wrapper">
+                <!-- Web Development -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <svg class="skill-tech-icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="10" y="20" width="108" height="72" rx="8" fill="#1e293b" />
+                            <rect x="18" y="28" width="92" height="56" rx="4" fill="#0f172a" />
+                            <path d="M48 46l-14 10 14 10M80 46l14 10-14 10M68 40l-8 22" stroke="#38bdf8"
+                                stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                            <path d="M50 92h28l6 16H44l6-16z" fill="#475569" />
+                            <rect x="36" y="108" width="56" height="6" rx="3" fill="#334155" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-card-name">Web Development</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 95%;"></div>
+                        <span class="skill-card-percent">95%</span>
+                    </div>
+                </div>
+
+                <!-- Web Design -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <img src="assets/web_design_logo.png" alt="Web Design" class="skill-tech-icon">
+                    </div>
+                    <h3 class="skill-card-name">Web Design</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 97%;"></div>
+                        <span class="skill-card-percent">97%</span>
+                    </div>
+                </div>
+
+                <!-- HTML -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <img src="assets/html5_logo.png" alt="HTML" class="skill-tech-icon">
+                    </div>
+                    <h3 class="skill-card-name">HTML</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 100%;"></div>
+                        <span class="skill-card-percent">100%</span>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <img src="assets/css3_logo.png" alt="CSS" class="skill-tech-icon">
+                    </div>
+                    <h3 class="skill-card-name">CSS</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 100%;"></div>
+                        <span class="skill-card-percent">100%</span>
+                    </div>
+                </div>
+
+                <!-- JavaScript -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <img src="assets/js_logo.png" alt="JavaScript" class="skill-tech-icon">
+                    </div>
+                    <h3 class="skill-card-name">JavaScript</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 90%;"></div>
+                        <span class="skill-card-percent">90%</span>
+                    </div>
+                </div>
+
+                <!-- Mobile App -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <svg class="skill-tech-icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="28" y="12" width="72" height="104" rx="12" fill="#334155" />
+                            <rect x="34" y="18" width="60" height="92" rx="6" fill="#0f172a" />
+                            <rect x="42" y="28" width="12" height="12" rx="3" fill="#ef4444" />
+                            <rect x="58" y="28" width="12" height="12" rx="3" fill="#3b82f6" />
+                            <rect x="74" y="28" width="12" height="12" rx="3" fill="#10b981" />
+                            <rect x="42" y="48" width="12" height="12" rx="3" fill="#eab308" />
+                            <rect x="58" y="48" width="12" height="12" rx="3" fill="#a855f7" />
+                            <rect x="74" y="48" width="12" height="12" rx="3" fill="#ec4899" />
+                            <rect x="42" y="68" width="12" height="12" rx="3" fill="#06b6d4" />
+                            <rect x="58" y="68" width="12" height="12" rx="3" fill="#f97316" />
+                            <rect x="74" y="68" width="12" height="12" rx="3" fill="#84cc16" />
+                            <circle cx="64" cy="100" r="4" fill="#64748b" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-card-name">Mobile App</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 90%;"></div>
+                        <span class="skill-card-percent">90%</span>
+                    </div>
+                </div>
+
+                <!-- Video Editing -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <svg class="skill-tech-icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M16 48v56a8 8 0 0 0 8 8h80a8 8 0 0 0 8-8V48H16z" fill="#1e293b" />
+                            <path d="M24 16h80a8 8 0 0 1 8 8v16H16V24a8 8 0 0 1 8-8z" fill="#0f172a" />
+                            <path
+                                d="M28 16l12 16h-8L20 16h8zm20 0l12 16h-8L40 16h8zm20 0l12 16h-8L60 16h8zm20 0l12 16h-8L80 16h8zm20 0l4 5.3v5.3l-12-16h8z"
+                                fill="#ffffff" />
+                            <rect x="12" y="38" width="8" height="12" rx="2" fill="#64748b" />
+                            <circle cx="64" cy="76" r="16" fill="#a855f7" />
+                            <polygon points="60 68 74 76 60 84" fill="#ffffff" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-card-name">Video Editing</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 94%;"></div>
+                        <span class="skill-card-percent">94%</span>
+                    </div>
+                </div>
+
+                <!-- Sketch -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <svg class="skill-tech-icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                            <polygon points="64 122 8 50 64 6 120 50" fill="#ea580c" />
+                            <polygon points="64 6 120 50 88 50" fill="#fca311" />
+                            <polygon points="64 6 8 50 40 50" fill="#fca311" />
+                            <polygon points="64 6 40 50 88 50" fill="#fdb813" />
+                            <polygon points="64 122 8 50 40 50" fill="#ea580c" />
+                            <polygon points="64 122 120 50 88 50" fill="#d97706" />
+                            <polygon points="64 122 40 50 88 50" fill="#f97316" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-card-name">Sketch</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 93%;"></div>
+                        <span class="skill-card-percent">93%</span>
+                    </div>
+                </div>
+
+                <!-- C++ -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <img src="assets/cpp_logo.png" alt="C++" class="skill-tech-icon">
+                    </div>
+                    <h3 class="skill-card-name">C++</h3>
+                    <div class="skill-card-progress-container">
+                        <div class="skill-card-progress-fill" style="width: 45%;"></div>
+                        <span class="skill-card-percent">45%</span>
+                    </div>
+                </div>
+
+                <!-- MongoDB Atlas -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <img src="assets/mongodb_logo.png" alt="MongoDB Atlas"
+                            class="skill-tech-icon mongodb-atlas-icon">
+                    </div>
+                    <h3 class="skill-card-name">MongoDB Atlas</h3>
+                    <div class="skill-card-progress-container" style="visibility: hidden;">
+                        <div class="skill-card-progress-fill" style="width: 0%;"></div>
+                        <span class="skill-card-percent">0%</span>
+                    </div>
+                </div>
+
+                <!-- AMD Vivado -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <svg class="skill-tech-icon" viewBox="0 0 120 70" xmlns="http://www.w3.org/2000/svg">
+                            <text x="68" y="32" font-family="'Montserrat', sans-serif" font-weight="900" font-size="22"
+                                fill="currentColor" text-anchor="end">AMD</text>
+                            <path d="M 74 14 H 92 V 32 H 86 V 20 H 74 Z" fill="currentColor" />
+                            <path d="M 74 26 H 80 V 32 H 74 Z" fill="currentColor" />
+                            <text x="56" y="58" font-family="'Montserrat', sans-serif" font-weight="500" font-size="18"
+                                fill="currentColor" text-anchor="middle" letter-spacing="0.5">Vivado</text>
+                        </svg>
+                    </div>
+                    <h3 class="skill-card-name">AMD Vivado</h3>
+                    <div class="skill-card-progress-container" style="visibility: hidden;">
+                        <div class="skill-card-progress-fill" style="width: 0%;"></div>
+                        <span class="skill-card-percent">0%</span>
+                    </div>
+                </div>
+
+                <!-- Basic Electronics -->
+                <div class="skill-card">
+                    <div class="skill-card-icon-wrap">
+                        <svg class="skill-tech-icon" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="20" y="20" width="88" height="88" rx="10" fill="#047857" />
+                            <rect x="36" y="36" width="56" height="56" rx="6" fill="#1f2937" />
+                            <rect x="42" y="10" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="54" y="10" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="66" y="10" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="78" y="10" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="42" y="102" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="54" y="102" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="66" y="102" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="78" y="102" width="6" height="16" rx="2" fill="#e2e8f0" />
+                            <rect x="10" y="42" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="10" y="54" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="10" y="66" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="10" y="78" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="102" y="42" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="102" y="54" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="102" y="66" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <rect x="102" y="78" width="16" height="6" rx="2" fill="#e2e8f0" />
+                            <circle cx="64" cy="64" r="8" fill="#10b981" />
+                        </svg>
+                    </div>
+                    <h3 class="skill-card-name">Basic Electronics</h3>
+                    <div class="skill-card-progress-container" style="visibility: hidden;">
+                        <div class="skill-card-progress-fill" style="width: 0%;"></div>
+                        <span class="skill-card-percent">0%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="section-container">
+            <span class="section-label">VISIT MY PORTFOLIO AND KEEP YOUR FEEDBACK</span>
+            <h2 class="section-title">My Projects</h2>
+
+            <div class="portfolio-grid">
+                <!-- Project 1 -->
+                <div class="portfolio-card" id="wearableProjectCard">
+                    <div class="card-image-wrapper">
+                        <img src="assets/wearable_elderly_project.png" alt="Wearable Device for Elderly"
+                            class="portfolio-card-img">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="card-meta">
+                            <span class="category">IoT / ESP32</span>
+                            <span class="likes-count">&#9825; 165</span>
+                        </div>
+                        <h3 class="portfolio-title">Wearable Device for Elderly</h3>
+                        <p class="portfolio-desc">An IoT fall-detection wearable with a real-time web dashboard to
+                            monitor and care for seniors.</p>
+                        <span class="hover-arrow">&rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card" id="shopifyProjectCard">
+                    <div class="card-image-wrapper">
+                        <img src="assets/shopify_project.png" alt="Shopify Ecommerce Website"
+                            class="portfolio-card-img">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="card-meta">
+                            <span class="category">React / Node / MongoDB</span>
+                            <span class="likes-count">&#9825; 142</span>
+                        </div>
+                        <h3 class="portfolio-title">Shopify - Ecommerce Website</h3>
+                        <p class="portfolio-desc">A full-featured online store with product listings, cart, and live
+                            deployment.</p>
+                        <span class="hover-arrow">&rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio-card" id="learnSpotProjectCard">
+                    <div class="card-image-wrapper">
+                        <img src="assets/learnspot_project.png" alt="The Learn Spot" class="portfolio-card-img">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="card-meta">
+                            <span class="category">HTML / CSS / JavaScript</span>
+                            <span class="likes-count">&#9825; 76</span>
+                        </div>
+                        <h3 class="portfolio-title">The Learn Spot</h3>
+                        <p class="portfolio-desc">An interactive exam planning platform to help students study smarter.
+                        </p>
+                        <span class="hover-arrow">&rarr;</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio-card" id="aesProjectCard">
+                    <div class="card-image-wrapper">
+                        <img src="assets/aes_project.png" alt="AES Encryption and Decryption (128-bit)"
+                            class="portfolio-card-img">
+                    </div>
+                    <div class="portfolio-content">
+                        <div class="card-meta">
+                            <span class="category">VERILOG HDL / AMD VIVADO / FPGA</span>
+                            <span class="likes-count">&#9825; 89</span>
+                        </div>
+                        <h3 class="portfolio-title">AES Encryption and Decryption (128-bit)</h3>
+                        <p class="portfolio-desc">Implemented AES-128 encryption and decryption using Verilog HDL on an
+                            FPGA. Designed, simulated, and verified the hardware architecture using AMD Vivado, focusing
+                            on secure and efficient cryptographic processing.</p>
+                        <span class="hover-arrow">&rarr;</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="certifications" id="certifications">
+        <div class="section-container">
+            <span class="section-label">Professional Certifications &amp; Achievements</span>
+            <h2 class="section-title">Certifications</h2>
+
+            <div class="certifications-grid">
+                <!-- Card 1 -->
+                <div class="cert-card" id="certCard1">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/axiom_hackathon_cert.jpg" alt="Axiom 24-Hour State Level Hackathon" class="cert-card-img">
+                    </div>
+                    <div class="cert-content">
+                        <span class="cert-category" style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block;">Hackathon Participation</span>
+                        <h3 class="cert-title">Axiom 24-Hour State Level Hackathon</h3>
+                        <p class="cert-org">SJB Institute of Technology (SJBIT), Bengaluru</p>
+                        <p class="cert-date">6–7 November 2025</p>
+                        <button class="btn-cert-view" id="viewCertBtn1">View Certificate</button>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="cert-card" id="certCard2">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/wie_code_cert.jpg" alt="WIE CODE 2K25 – National Level Hackathon" class="cert-card-img">
+                    </div>
+                    <div class="cert-content">
+                        <span class="cert-category" style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block;">National Level Hackathon</span>
+                        <h3 class="cert-title">WIE CODE 2K25 – National Level Hackathon</h3>
+                        <p class="cert-org">IEEE WIE SIT Student Branch, Siddaganga Institute of Technology (SIT), Tumakuru</p>
+                        <p class="cert-date">06 December 2025</p>
+                        <button class="btn-cert-view" id="viewCertBtn2">View Certificate</button>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="cert-card" id="certCard3">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/hackz_cert.jpg" alt="HACK-Z 2025 – Hackathon" class="cert-card-img">
+                    </div>
+                    <div class="cert-content">
+                        <span class="cert-category" style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block;">Hackathon Participation</span>
+                        <h3 class="cert-title">HACK-Z 2025 – Hackathon</h3>
+                        <p class="cert-org">IEEE Photonics Society & IEEE Communications Society (ComSoc) Joint Chapter, Siddaganga Institute of Technology (SIT), Tumakuru</p>
+                        <p class="cert-date">13 December 2025</p>
+                        <button class="btn-cert-view" id="viewCertBtn3">View Certificate</button>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="cert-card" id="certCard4">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/codechef_cpp_cert.jpg" alt="Learn Programming and Problem Solving using C++" class="cert-card-img">
+                    </div>
+                    <div class="cert-content">
+                        <span class="cert-category" style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block;">Programming Certification</span>
+                        <h3 class="cert-title">Learn Programming and Problem Solving using C++</h3>
+                        <p class="cert-org">CodeChef</p>
+                        <p class="cert-date">26 January 2025</p>
+                        <button class="btn-cert-view" id="viewCertBtn4">View Certificate</button>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="cert-card" id="certCard5">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/nutanix_cert.png" alt="Nutanix Certified Associate 6" class="cert-card-img">
+                    </div>
+                    <div class="cert-content">
+                        <span class="cert-category" style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block;">Cloud Computing Certification</span>
+                        <h3 class="cert-title">Nutanix Certified Associate 6</h3>
+                        <p class="cert-org">Nutanix</p>
+                        <p class="cert-date">16 April 2026</p>
+                        <button class="btn-cert-view" id="viewCertBtn5">View Certificate</button>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="cert-card" id="certCard6">
+                    <div class="cert-image-wrapper">
+                        <img src="assets/cognizant_cert.png" alt="Cognizant Technoverse Hackathon 2026" class="cert-card-img">
+                    </div>
+                    <div class="cert-content">
+                        <span class="cert-category" style="font-size: 0.8rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 0.25rem; text-transform: uppercase; letter-spacing: 0.5px; display: inline-block;">National Hackathon Participation</span>
+                        <h3 class="cert-title">Cognizant Technoverse Hackathon 2026</h3>
+                        <p class="cert-org">Cognizant</p>
+                        <p class="cert-date">2026</p>
+                        <button class="btn-cert-view" id="viewCertBtn6">View Certificate</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume" id="resume">
+        <div class="section-container">
+            <span class="section-label">MY EDUCATION HISTORY</span>
+            <h2 class="section-title">My Resume</h2>
+
+            <div class="resume-grid">
+                <!-- Education Column -->
+                <div class="resume-column">
+                    <h3 class="column-title">Education Quality</h3>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="item-header">
+                                <div>
+                                    <h4 class="item-title">Bachelor of Engineering (B.E.) – Electronics &amp;
+                                        Communication Engineering</h4>
+                                    <span class="item-subtitle">Siddaganga Institute of Technology (SIT), Tumakuru,
+                                        Karnataka</span>
+                                </div>
+                                <span class="item-badge">2023 – Present</span>
+                            </div>
+                            <p class="item-desc">Currently pursuing a Bachelor of Engineering in Electronics &amp;
+                                Communication Engineering with a focus on Embedded Systems, FPGA Design, IoT, Digital
+                                Electronics, VLSI, and Full Stack Web Development. Actively building projects involving
+                                hardware-software integration and modern web technologies.</p>
+                        </div>
+
+                        <div class="timeline-item">
+                            <div class="item-header">
+                                <div>
+                                    <h4 class="item-title">Pre-University Course (PCMB)</h4>
+                                    <span class="item-subtitle">Jain PU College, Tumakuru</span>
+                                </div>
+                                <span class="item-badge">2021 – 2023</span>
+                            </div>
+                            <p class="item-desc">Completed Pre-University education with Physics, Chemistry,
+                                Mathematics, and Biology (PCMB), building a strong foundation in analytical thinking,
+                                mathematics, and science before pursuing engineering.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <span class="section-label">CONTACT</span>
+            <h2 class="section-title">Contact With Me</h2>
+
+            <div class="contact-grid">
+                <!-- Info Card -->
+                <div class="contact-info-card">
+                    <div class="info-card-media">
+                        <img src="assets/yashas_portrait.jpg" alt="Yashas C S" class="contact-avatar">
+                    </div>
+                    <div class="info-card-body">
+                        <h3 class="info-name">Yashas C S</h3>
+                        <p class="info-role">Electronics & Communication Engineering Student | Full Stack Developer |
+                            IoT &amp; FPGA Enthusiast</p>
+                        <p class="info-desc">Passionate Electronics &amp; Communication Engineering student with
+                            interests in Full Stack Web Development, IoT, and FPGA Design. Actively seeking internship
+                            and entry-level opportunities to apply my skills, contribute to real-world projects, and
+                            continue learning.</p>
+
+                        <div class="info-details-list">
+                            <p><strong>Phone:</strong> <a href="tel:+918183809290">+91 8183809290</a></p>
+                            <p><strong>Email:</strong> <a
+                                    href="mailto:yashasyashucs2005@gmail.com">yashasyashucs2005@gmail.com</a></p>
+                        </div>
+
+                        <div class="info-socials-box">
+                            <span class="socials-title">FIND ME ON</span>
+                            <div class="socials-links">
+                                <a href="https://github.com/yashas-cmd-spec" target="_blank" rel="noopener noreferrer"
+                                    class="social-icon-btn">GitHub</a>
+                                <a href="https://www.linkedin.com/in/yashas-c-s-783402397/" target="_blank"
+                                    rel="noopener noreferrer" class="social-icon-btn">LinkedIn</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Card -->
+                <div class="contact-form-card">
+                    <form id="contactForm" action="#" method="POST">
+                        <div class="form-row-double">
+                            <div class="form-group">
+                                <label for="name">YOUR NAME</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">PHONE NUMBER</label>
+                                <input type="text" id="phone" name="phone">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">EMAIL</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">SUBJECT</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">YOUR MESSAGE</label>
+                            <textarea id="message" name="message" rows="6" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            SEND MESSAGE
+                            <svg class="btn-submit-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Yashas C S. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Resume Selection Modal Overlay -->
+    <div class="resume-modal-overlay" id="resumeModal">
+        <div class="resume-modal-container">
+            <button class="resume-modal-close" id="closeModalBtn" aria-label="Close modal">&times;</button>
+            <h3 class="resume-modal-title">Choose Resume</h3>
+            <p class="resume-modal-subtitle">Select the version of the resume you want to download.</p>
+            <div class="resume-modal-actions">
+                <a href="assets/Yashas__Resume__.pdf" download="Yashas_Resume.pdf"
+                    class="btn-modal-resume btn-it-resume" id="itResumeBtn">
+                    IT Resume
+                </a>
+                <a href="assets/yashas_resume_core.pdf" download="yashas_resume_core.pdf"
+                    class="btn-modal-resume btn-core-resume" id="coreResumeBtn">
+                    Core Resume
+                </a>
+            </div>
+            <button class="btn-modal-cancel" id="cancelModalBtn">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Shopify Project Modal -->
+    <div class="resume-modal-overlay" id="shopifyProjectModal" role="dialog" aria-modal="true"
+        aria-labelledby="shopifyProjectModalTitle">
+        <div class="resume-modal-container project-modal-container">
+            <button class="resume-modal-close" id="closeShopifyModalBtn" aria-label="Close modal">&times;</button>
+            <div class="project-modal-icon">&#128722;</div>
+            <h3 class="resume-modal-title" id="shopifyProjectModalTitle">Choose an Option</h3>
+            <p class="resume-modal-subtitle">Where would you like to go?</p>
+            <div class="resume-modal-actions project-modal-actions">
+                <a href="https://github.com/yashas-cmd-spec/E-commercewebsite-" target="_blank"
+                    rel="noopener noreferrer" class="btn-modal-resume btn-it-resume" id="shopifyGithubBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                        style="margin-right:8px;vertical-align:middle">
+                        <path
+                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg>
+                    GitHub
+                </a>
+                <a href="https://ecommerce-shop-2rw1.onrender.com/" target="_blank" rel="noopener noreferrer"
+                    class="btn-modal-resume btn-core-resume" id="shopifyLiveDemoBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="margin-right:8px;vertical-align:middle">
+                        <circle cx="12" cy="12" r="10" />
+                        <line x1="2" y1="12" x2="22" y2="12" />
+                        <path
+                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                    </svg>
+                    Live Demo
+                </a>
+            </div>
+            <button class="btn-modal-cancel" id="cancelShopifyModalBtn">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Wearable Project Modal -->
+    <div class="resume-modal-overlay" id="projectModal" role="dialog" aria-modal="true"
+        aria-labelledby="projectModalTitle">
+        <div class="resume-modal-container project-modal-container">
+            <button class="resume-modal-close" id="closeProjectModalBtn" aria-label="Close modal">&times;</button>
+            <div class="project-modal-icon">&#128275;</div>
+            <h3 class="resume-modal-title" id="projectModalTitle">Choose an Option</h3>
+            <p class="resume-modal-subtitle">Where would you like to go?</p>
+            <div class="resume-modal-actions project-modal-actions">
+                <a href="https://github.com/yashas-cmd-spec/wearabledevice_for_elders" target="_blank"
+                    rel="noopener noreferrer" class="btn-modal-resume btn-it-resume" id="projectGithubBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                        style="margin-right:8px;vertical-align:middle">
+                        <path
+                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg>
+                    GitHub
+                </a>
+                <a href="https://esp32-fall-monitor.onrender.com/" target="_blank" rel="noopener noreferrer"
+                    class="btn-modal-resume btn-core-resume" id="projectLiveDemoBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        style="margin-right:8px;vertical-align:middle">
+                        <circle cx="12" cy="12" r="10" />
+                        <line x1="2" y1="12" x2="22" y2="12" />
+                        <path
+                            d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                    </svg>
+                    Live Demo
+                </a>
+            </div>
+            <button class="btn-modal-cancel" id="cancelProjectModalBtn">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Learn Spot Project Modal -->
+    <div class="resume-modal-overlay" id="learnSpotProjectModal" role="dialog" aria-modal="true"
+        aria-labelledby="learnSpotProjectModalTitle">
+        <div class="resume-modal-container project-modal-container">
+            <button class="resume-modal-close" id="closeLearnSpotModalBtn" aria-label="Close modal">&times;</button>
+            <div class="project-modal-icon">&#127979;</div>
+            <h3 class="resume-modal-title" id="learnSpotProjectModalTitle">Choose an Option</h3>
+            <p class="resume-modal-subtitle">Where would you like to go?</p>
+            <div class="resume-modal-actions project-modal-actions">
+                <a href="https://github.com/yashas-cmd-spec/Techtitans4_47" target="_blank" rel="noopener noreferrer"
+                    class="btn-modal-resume btn-it-resume" id="learnSpotGithubBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                        style="margin-right:8px;vertical-align:middle">
+                        <path
+                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg>
+                    GitHub
+                </a>
+            </div>
+            <button class="btn-modal-cancel" id="cancelLearnSpotModalBtn">Cancel</button>
+        </div>
+    </div>
+
+    <!-- AES Encryption Project Modal -->
+    <div class="resume-modal-overlay" id="aesProjectModal" role="dialog" aria-modal="true"
+        aria-labelledby="aesProjectModalTitle">
+        <div class="resume-modal-container project-modal-container">
+            <button class="resume-modal-close" id="closeAesModalBtn" aria-label="Close modal">&times;</button>
+            <div class="project-modal-icon">&#128274;</div>
+            <h3 class="resume-modal-title" id="aesProjectModalTitle">Choose an Option</h3>
+            <p class="resume-modal-subtitle">Where would you like to go?</p>
+            <div class="resume-modal-actions project-modal-actions">
+                <a href="https://github.com/yashas-cmd-spec/Aes_Encryption_VLSI_FPGA" target="_blank"
+                    rel="noopener noreferrer" class="btn-modal-resume btn-it-resume" id="aesGithubBtn">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"
+                        style="margin-right:8px;vertical-align:middle">
+                        <path
+                            d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+                    </svg>
+                    GitHub
+                </a>
+            </div>
+            <button class="btn-modal-cancel" id="cancelAesModalBtn">Cancel</button>
+        </div>
+    </div>
+
+    <!-- Certification Modals -->
+    <!-- Modal 1 -->
+    <div class="resume-modal-overlay cert-modal-overlay" id="certModal1" role="dialog" aria-modal="true" aria-labelledby="certModalTitle1">
+        <div class="resume-modal-container cert-modal-container">
+            <button class="resume-modal-close close-cert-modal" id="closeCertModal1" aria-label="Close modal">&times;</button>
+            <div class="cert-modal-img-wrapper">
+                <img src="assets/axiom_hackathon_cert.jpg" alt="Axiom 24-Hour State Level Hackathon Large" class="cert-modal-large-img">
+            </div>
+            <div class="cert-modal-details">
+                <h3 class="resume-modal-title" id="certModalTitle1">Axiom 24-Hour State Level Hackathon</h3>
+                <p class="cert-modal-org"><strong>Issued by:</strong> SJB Institute of Technology (SJBIT), Bengaluru</p>
+                <p class="cert-modal-date"><strong>Date:</strong> 6–7 November 2025</p>
+                <p class="cert-modal-desc" style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin-top: 1rem;">
+                    Participated in the 24-Hour State Level "AXIOM" Hackathon as a member of <strong>Tech Titans</strong>, representing <strong>Siddaganga Institute of Technology (SIT), Tumakuru</strong>, where we collaborated to design and develop an innovative software solution under strict time constraints.
+                </p>
+            </div>
+            <button class="btn-modal-cancel cancel-cert-modal" id="cancelCertModal1">Close</button>
+        </div>
+    </div>
+
+    <!-- Modal 2 -->
+    <div class="resume-modal-overlay cert-modal-overlay" id="certModal2" role="dialog" aria-modal="true" aria-labelledby="certModalTitle2">
+        <div class="resume-modal-container cert-modal-container">
+            <button class="resume-modal-close close-cert-modal" id="closeCertModal2" aria-label="Close modal">&times;</button>
+            <div class="cert-modal-img-wrapper">
+                <img src="assets/wie_code_cert.jpg" alt="WIE CODE 2K25 – National Level Hackathon Large" class="cert-modal-large-img">
+            </div>
+            <div class="cert-modal-details">
+                <h3 class="resume-modal-title" id="certModalTitle2">WIE CODE 2K25 – National Level Hackathon</h3>
+                <p class="cert-modal-org"><strong>Issued by:</strong> IEEE WIE SIT Student Branch, Siddaganga Institute of Technology (SIT), Tumakuru</p>
+                <p class="cert-modal-date"><strong>Date:</strong> 06 December 2025</p>
+                <p class="cert-modal-achievement" style="color: var(--primary-color); font-weight: 700; margin-top: 0.5rem; font-size: 0.95rem;">
+                    🏆 Selected among the Top 10 Finalist Teams
+                </p>
+                <p class="cert-modal-desc" style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin-top: 1rem;">
+                    Participated in <strong>WIE CODE 2K25</strong>, a 12-hour National Level Hackathon organized by the <strong>IEEE WIE SIT Student Branch</strong> at Siddaganga Institute of Technology. Collaborated with my team to develop an innovative solution under time constraints and earned a place among the <strong>Top 10 finalist teams</strong>.
+                </p>
+            </div>
+            <button class="btn-modal-cancel cancel-cert-modal" id="cancelCertModal2">Close</button>
+        </div>
+    </div>
+
+    <!-- Modal 3 -->
+    <div class="resume-modal-overlay cert-modal-overlay" id="certModal3" role="dialog" aria-modal="true" aria-labelledby="certModalTitle3">
+        <div class="resume-modal-container cert-modal-container">
+            <button class="resume-modal-close close-cert-modal" id="closeCertModal3" aria-label="Close modal">&times;</button>
+            <div class="cert-modal-img-wrapper">
+                <img src="assets/hackz_cert.jpg" alt="HACK-Z 2025 – Hackathon Large" class="cert-modal-large-img">
+            </div>
+            <div class="cert-modal-details">
+                <h3 class="resume-modal-title" id="certModalTitle3">HACK-Z 2025 – Hackathon</h3>
+                <p class="cert-modal-org"><strong>Issued by:</strong> IEEE Photonics Society & IEEE Communications Society (ComSoc) Joint Chapter, Siddaganga Institute of Technology (SIT), Tumakuru</p>
+                <p class="cert-modal-date"><strong>Date:</strong> 13 December 2025</p>
+                <p class="cert-modal-achievement" style="color: var(--primary-color); font-weight: 700; margin-top: 0.5rem; font-size: 0.95rem;">
+                    🏆 Selected among the Top 10 Finalist Teams
+                </p>
+                <p class="cert-modal-desc" style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin-top: 1rem;">
+                    Participated in <strong>HACK-Z 2025</strong>, a hackathon organized by the <strong>IEEE Photonics Society & IEEE Communications Society (ComSoc) Joint Chapter</strong> at Siddaganga Institute of Technology. Collaborated with my team to develop an innovative solution within the competition timeline and earned a place among the <strong>Top 10 finalist teams</strong>.
+                </p>
+            </div>
+            <button class="btn-modal-cancel cancel-cert-modal" id="cancelCertModal3">Close</button>
+        </div>
+    </div>
+
+    <!-- Modal 4 -->
+    <div class="resume-modal-overlay cert-modal-overlay" id="certModal4" role="dialog" aria-modal="true" aria-labelledby="certModalTitle4">
+        <div class="resume-modal-container cert-modal-container">
+            <button class="resume-modal-close close-cert-modal" id="closeCertModal4" aria-label="Close modal">&times;</button>
+            <div class="cert-modal-img-wrapper">
+                <img src="assets/codechef_cpp_cert.jpg" alt="Learn Programming and Problem Solving using C++ Large" class="cert-modal-large-img">
+            </div>
+            <div class="cert-modal-details">
+                <h3 class="resume-modal-title" id="certModalTitle4">Learn Programming and Problem Solving using C++</h3>
+                <p class="cert-modal-org"><strong>Issued by:</strong> CodeChef</p>
+                <p class="cert-modal-date"><strong>Date:</strong> 26 January 2025</p>
+                <p class="cert-modal-desc" style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin-top: 1rem;">
+                    Successfully completed the <strong>Learn Programming and Problem Solving using C++</strong> course offered by <strong>CodeChef</strong>. The program covered C++ programming fundamentals, problem-solving techniques, algorithms, control structures, functions, arrays, object-oriented programming basics, and hands-on coding projects to strengthen programming and analytical skills.
+                </p>
+            </div>
+            <button class="btn-modal-cancel cancel-cert-modal" id="cancelCertModal4">Close</button>
+        </div>
+    </div>
+
+    <!-- Modal 5 -->
+    <div class="resume-modal-overlay cert-modal-overlay" id="certModal5" role="dialog" aria-modal="true" aria-labelledby="certModalTitle5">
+        <div class="resume-modal-container cert-modal-container">
+            <button class="resume-modal-close close-cert-modal" id="closeCertModal5" aria-label="Close modal">&times;</button>
+            <div class="cert-modal-img-wrapper">
+                <img src="assets/nutanix_cert.png" alt="Nutanix Certified Associate 6 Large" class="cert-modal-large-img">
+            </div>
+            <div class="cert-modal-details">
+                <h3 class="resume-modal-title" id="certModalTitle5">Nutanix Certified Associate 6</h3>
+                <p class="cert-modal-org"><strong>Issued by:</strong> Nutanix</p>
+                <p class="cert-modal-category" style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.25rem;"><strong>Category:</strong> Cloud Computing Certification</p>
+                <p class="cert-modal-date"><strong>Issued:</strong> 16 April 2026</p>
+                <p class="cert-modal-desc" style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin-top: 1rem;">
+                    Successfully earned the <strong>Nutanix Certified Associate 6 (NCA 6)</strong> certification by demonstrating foundational knowledge of <strong>Nutanix Multicloud Infrastructure (NCI)</strong>, virtualization concepts, storage, networking, cluster management, and cloud infrastructure fundamentals. This certification validates the ability to understand and work with enterprise cloud and hyperconverged infrastructure technologies.
+                </p>
+            </div>
+            <button class="btn-modal-cancel cancel-cert-modal" id="cancelCertModal5">Close</button>
+        </div>
+    </div>
+
+    <!-- Modal 6 -->
+    <div class="resume-modal-overlay cert-modal-overlay" id="certModal6" role="dialog" aria-modal="true" aria-labelledby="certModalTitle6">
+        <div class="resume-modal-container cert-modal-container">
+            <button class="resume-modal-close close-cert-modal" id="closeCertModal6" aria-label="Close modal">&times;</button>
+            <div class="cert-modal-img-wrapper">
+                <img src="assets/cognizant_cert.png" alt="Cognizant Technoverse Hackathon 2026 Large" class="cert-modal-large-img">
+            </div>
+            <div class="cert-modal-details">
+                <h3 class="resume-modal-title" id="certModalTitle6">Cognizant Technoverse Hackathon 2026</h3>
+                <p class="cert-modal-org"><strong>Issued by:</strong> Cognizant</p>
+                <p class="cert-modal-category" style="color: var(--text-secondary); font-size: 0.9rem; margin-top: 0.25rem;"><strong>Category:</strong> National Hackathon Participation</p>
+                <p class="cert-modal-date"><strong>Issued:</strong> 2026</p>
+                <p class="cert-modal-desc" style="font-size: 0.9rem; line-height: 1.6; color: var(--text-secondary); margin-top: 1rem;">
+                    Awarded by <strong>Cognizant</strong> in recognition of participation in the <strong>Cognizant Technoverse Hackathon 2026</strong>. Participated in a national-level innovation hackathon focused on solving real-world technology challenges through collaborative software development, problem-solving, and innovative thinking while working in a team environment.
+                </p>
+            </div>
+            <button class="btn-modal-cancel cancel-cert-modal" id="cancelCertModal6">Close</button>
+        </div>
+    </div>
+
+    <!-- Main Javascript File -->
+    <script src="script.js"></script>
+</body>
+
+</html>

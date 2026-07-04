@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="badge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+  </defs>
+  <!-- Background border -->
+  <rect width="800" height="600" fill="url(#bg-grad)" stroke="#cbd5e1" stroke-width="12" rx="16"/>
+  <rect x="24" y="24" width="752" height="552" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="12 6" rx="8"/>
+  <rect x="36" y="36" width="728" height="528" fill="none" stroke="#64748b" stroke-width="1" rx="4"/>
+  
+  <!-- Corner decorations -->
+  <path d="M 36 76 L 36 36 L 76 36" fill="none" stroke="#64748b" stroke-width="4"/>
+  <path d="M 764 76 L 764 36 L 724 36" fill="none" stroke="#64748b" stroke-width="4"/>
+  <path d="M 36 524 L 36 564 L 76 564" fill="none" stroke="#64748b" stroke-width="4"/>
+  <path d="M 764 524 L 764 564 L 724 564" fill="none" stroke="#64748b" stroke-width="4"/>
+  
+  <!-- Header Text -->
+  <text x="400" y="130" font-family="'Montserrat', 'Poppins', sans-serif" font-size="34" font-weight="800" fill="#1e293b" text-anchor="middle" letter-spacing="6">CERTIFICATE</text>
+  <text x="400" y="170" font-family="'Poppins', sans-serif" font-size="14" font-weight="600" fill="#64748b" text-anchor="middle" letter-spacing="3">OF COMPLETION &amp; ACHIEVEMENT</text>
+  
+  <!-- Divider -->
+  <line x1="250" y1="210" x2="550" y2="210" stroke="#cbd5e1" stroke-width="2"/>
+  
+  <!-- Content -->
+  <text x="400" y="260" font-family="'Poppins', sans-serif" font-size="16" font-style="italic" fill="#64748b" text-anchor="middle">This document is proudly presented to</text>
+  <text x="400" y="325" font-family="'Montserrat', 'Poppins', sans-serif" font-size="32" font-weight="700" fill="#0f172a" text-anchor="middle" letter-spacing="1">[ STUDENT NAME ]</text>
+  
+  <text x="400" y="390" font-family="'Poppins', sans-serif" font-size="15" fill="#475569" text-anchor="middle">For successfully completing all requirements of the program</text>
+  <text x="400" y="420" font-family="'Montserrat', 'Poppins', sans-serif" font-size="18" font-weight="700" fill="#2563eb" text-anchor="middle" letter-spacing="1">[ CERTIFICATION COURSE TITLE ]</text>
+  
+  <line x1="300" y1="460" x2="500" y2="460" stroke="#e2e8f0" stroke-width="1.5"/>
+  
+  <!-- Seal Badge -->
+  <g transform="translate(400, 510)">
+    <circle cx="0" cy="0" r="30" fill="url(#badge-grad)" stroke="#94a3b8" stroke-width="2"/>
+    <polygon points="0,-20 5,-5 20,-5 8,5 12,20 0,10 -12,20 -8,5 -20,-5 -5,-5" fill="#f8fafc"/>
+  </g>
+</svg>
